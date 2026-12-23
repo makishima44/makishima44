@@ -20,7 +20,7 @@
 <table align="center">
   <tr>
     <td>📧 Email:</td>
-    <td><a href="mailto:metallist15431543@email.com">metallist15431543@gmail.com</a></td>
+    <td><a href="mailto:metallist15431543@gmail.com">metallist15431543@gmail.com</a></td>
   </tr>
   <tr>
     <td>💬 Telegram:</td>
